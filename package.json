@@ -1,0 +1,1 @@
+{"name":"gniotki-serwer","version":"1.0.0","description":"Serwer gry przez internet dla Gniotków (pokoje, pozycje graczy, zjadanie)","main":"server.js","scripts":{"start":"node server.js"},"dependencies":{"ws":"^8.18.0"},"engines":{"node":">=18"}}
